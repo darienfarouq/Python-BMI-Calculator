@@ -27,4 +27,4 @@ else :
 
         st.info("⚠️Please enter a valid weight and a height more than 0!")
 
-st.write("Developed by 𝒜𝓇𝒾𝑒")
+st.write("Developed by 𝓓𝓪𝓻𝓲𝓮𝓷 𝓐𝔂𝓶𝓪𝓷")
