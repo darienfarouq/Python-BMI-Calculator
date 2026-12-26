@@ -24,3 +24,6 @@ A simple web-based BMI Calculator built using Python and Streamlit. It allows us
 - Practicing Python fundamentals.
 - Building interactive web applications using Streamlit.
 - Working with user input and mathematical calculations.
+
+## App Screenshot
+![BMI Calculator Result](bmi.png)
