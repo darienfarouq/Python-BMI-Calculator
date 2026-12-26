@@ -18,7 +18,7 @@ A simple web-based BMI Calculator built using Python and Streamlit. It allows us
 2. Install Streamlit using:
    `pip install streamlit`
 3. Run the application:
-   `streamlit run app.py`
+   `python -m streamlit run "file_Location"`
 
 ## What I Learned
 - Practicing Python fundamentals.
